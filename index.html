@@ -35,13 +35,15 @@
 </head>
 <body>
   <div id="status">Loading…</div>
-  <form id="gate" autocomplete="off">
-    <h1>🔒 This document is end-to-end encrypted</h1>
-    <p>Enter the passphrase the sender gave you separately. It is used only in your browser — it is never sent anywhere.</p>
-    <input id="pw" type="password" placeholder="Passphrase" autofocus>
-    <button type="submit">Unlock</button>
-    <div id="err"></div>
-  </form>
+  <div id="gate">
+    <form id="pf" autocomplete="off">
+      <h1>🔒 This document is end-to-end encrypted</h1>
+      <p>Enter the passphrase the sender gave you separately. It is used only in your browser — it is never sent anywhere.</p>
+      <input id="pw" type="password" placeholder="Passphrase" autofocus>
+      <button type="submit">Unlock</button>
+      <div id="err"></div>
+    </form>
+  </div>
   <a id="dl">⬇ Download .md</a>
   <div id="view"></div>
   <footer>Decrypted in your browser. The host of this page and the storage server never see the contents.</footer>
